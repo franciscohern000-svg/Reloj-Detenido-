@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>¿Estás viendo lo mismo que yo?</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      background-color: #000;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Courier New', monospace;
+    }
+
+    .clock {
+      font-size: 120px;
+      font-weight: bold;
+      letter-spacing: 6px;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.2s ease;
+    }
+
+    .clock:hover {
+      transform: scale(1.05);
+      text-shadow: 0 0 20px rgba(255,255,255,0.3);
+    }
+
+    .phrase {
+      font-size: 22px;
+      margin-top: 30px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 500px) {
+      .clock { font-size: 80px; }
+      .phrase { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="clock" id="clock" title="Haz clic para abrir TikTok">3:15</div>
+  <div class="phrase">¿Estás viendo lo mismo que yo?</div>
+
+  <script>
+    // Al hacer clic en el reloj, abre el TikTok en una nueva pestaña
+    document.getElementById('clock').addEventListener('click', () => {
+      window.open('https://www.tiktok.com/@franciscohernndez9180?_t=ZS-90kb6kFJgJj&_r=1', '_blank');
+    });
+  </script>
+</body>
+</html>
